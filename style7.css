@@ -1,0 +1,140 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+.color-body {
+  color: #0c0c0c;
+  background: #4568dc; /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, #b06ab3, #4568dc);
+  background: linear-gradient(
+    to right,
+    #b06ab3,
+    #4568dc
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Card Style (Header + Form Sections) */
+.header,
+.event-form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+/* Header */
+.header-content {
+  text-align: center;
+  padding: 15vmin;
+  background: #8e2de2;
+  background: -webkit-linear-gradient(to right, #4a00e0, #8e2de2);
+  background: linear-gradient(to right, #4a00e0, #8e2de2);
+}
+
+.header-content:hover {
+  background: #8e2de2;
+  background: -webkit-linear-gradient(to right, #8e2de2, #4a00e0);
+  background: linear-gradient(to right, #8e2de2, #4a00e0);
+}
+
+.header-content h1 {
+  font-size: 6vmin;
+  font-weight: bold;
+  color: #090958; /* Blue heading */
+  margin: 10px 0;
+}
+
+.header-content p {
+  color: #050c27;
+  font-size: 3vmin;
+}
+
+/* Section Header with Icon */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.section-header svg {
+  background: #4a4ae6;
+  padding: 6px;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.section-header h2 {
+  font-size: 18px;
+  color: #333;
+}
+
+/* Form Fields */
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  padding-bottom: 10px;
+  font-size: 14px;
+  color: #5e65ca;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Button */
+.btn{ 
+  background-color: #4a4ae6;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+.btn:hover {
+  background-color: #3a3ad6;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header,
+  .event-form {
+    padding: 20px;
+  }
+}

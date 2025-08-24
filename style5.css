@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #5e90c2;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+}
+
+.header {
+  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+  color: white;
+  margin-top: 120px;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header:hover {
+  background: linear-gradient(135deg, #205dbf 100%, #052590 100%);
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.phno a {
+  padding: 10px 12px;
+  background-color: rgb(57, 95, 220);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.phno a:hover {
+  background-color: rgb(24, 63, 148);
+}
+
+.bookings-table {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.table-header {
+  background: #f8fafc;
+  padding: 20px 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table-header h3 {
+  color: #1e293b;
+  font-size: 1.3rem;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #f1f5f9;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #475569;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.student-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.student-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.student-details h4 {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.student-details p {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.event-info h4 {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.event-info p {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.event-display {
+
+  background-color: rgba(116, 161, 215, 0.966);
+  border-radius: 20px;
+  padding: 6vmin;
+  position: fixed;       
+  top: 50%;             
+  left: 50%;              
+  transform: translate(-50%, -50%);  
+  z-index: 100;
+  text-align: center;
+  min-width: 300px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+  font-weight: bold;
+  
+}
+
+.event-div a{
+    font-size: 2.3vmin;
+    text-decoration: none;
+    color: rgb(13, 77, 225);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.notFound{
+  text-align: center;
+  background-color: rgb(198, 221, 239);
+  border-radius: 10px;
+}
+
+.event-div:hover{
+    background-color: #c6d3e7d0;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  .header {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .filter-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .table-container {
+    font-size: 0.85rem;
+  }
+
+  th,
+  td {
+    padding: 10px 8px;
+  }
+
+  .student-info {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .phno {
+    flex-direction: column;
+    gap: 5px;
+  }
+}

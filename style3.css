@@ -1,0 +1,373 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.parent-body {
+  font-family: Arial, sans-serif;
+  background: #eeaeca;
+  background: radial-gradient(
+    circle,
+    rgba(238, 174, 202, 1) 0%,
+    rgba(148, 187, 233, 1) 100%
+  );
+}
+
+.link-open {
+  text-decoration: none;
+  padding-bottom: 6vmin;
+}
+
+.welcome {
+  padding-top: 2vmin;
+  text-align: center;
+  margin: 40px 0 60px 0;
+}
+
+.welcome h1 {
+  font-size: 4em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.welcome p {
+  color: #262525;
+  font-size: 1.5em;
+}
+
+.dashboard-boxes {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.box {
+  padding: 50px 30px;
+  border-radius: 8px;
+  box-shadow: 10px 10px 30px black;
+  text-align: center;
+  width: 300px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-20px);
+}
+
+.box h3 {
+  font-size: 1.9em;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.box p {
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+.events-box {
+  border-top: 6px solid #3b0363;
+  background-color: #5d0f94;
+  z-index: 1000;
+}
+
+.view-edit-box {
+  border-top: 6px solid #971657;
+  background-color: #F9629F;
+}
+
+.booking-box {
+  border-top: 6px solid #040460;
+  background-color: #0000ff;
+}
+
+/* admin event adding
+create */
+
+header {
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 6vmin;
+}
+
+main {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.container {
+  width: 100vw;
+}
+
+.main-content {
+  max-width: 900px;
+}
+
+.event-form {
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #f6f6f6;
+}
+
+/***search-box***/
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: rgb(255, 224, 229);
+  border:none;
+}
+
+.search-box{
+  width: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.form-search{
+  display: flex;
+  gap: 10px;
+}
+
+
+h2 {
+  text-align: center;
+}
+
+.form-actions {
+  text-align: center;
+  margin-top: 30px;
+}
+
+
+@media (max-width: 768px) {
+  main {
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  .event-form {
+    padding: 20px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+
+
+
+
+
+/**************/
+/* Table Data Admin View Styling ***/
+
+/* Background Gradient */
+.body-class {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background: linear-gradient(to right, #BB377D, #FBD3E9);
+  font-family: Arial, sans-serif;
+  padding: 2vmin;
+  box-sizing: border-box;
+}
+
+/* Table Wrapper for Scroll */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;       /* Horizontal scroll on small screens */
+  margin: 20px 0;
+}
+
+/* Table Styling */
+table {
+  border-collapse: collapse;
+  width: 100%;             /* Full width always */
+  min-width: 800px;        /* Ensures scroll if screen too small */
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin: auto;
+}
+
+/* Header */
+th {
+  background-color: #BB377D;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 1rem;
+  text-align: center;
+  white-space: nowrap;     /* Prevent wrapping for header */
+}
+
+/* Table Cells */
+td {
+  padding: 0.8rem;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-size: 1rem;
+  color: #333;
+  word-break: break-word;  /* Wrap text inside cells */
+}
+
+/* Hover Effect */
+tr:hover {
+  background-color: #f8e6ef;
+  transition: background 0.3s ease;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  background-color: #BB377D;;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: none;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover {
+  cursor: pointer;
+  background: #e838b0;
+  transform: scale(1.05);
+}
+
+/* Search Input */
+.event_head input {
+  background-color: #fff;
+  height: 40px;
+  padding: 0.5rem;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  th, td {
+    font-size: 0.85rem;
+    padding: 0.5rem;
+  }
+
+  .btn{
+     font-size: 0.8rem;
+     padding: 0.6rem;
+  }
+  .event_head input {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  table {
+    min-width: 600px;  /* Force scroll on very small screens */
+  }
+  th, td {
+    font-size: 0.8rem;
+  }
+  .btn {
+    font-size: 0.7rem;
+    padding: 0.6rem 0.10rem;
+  }
+}
+
+/* Search Container */
+.search-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;       /* Wraps on small screens */
+  gap: 10px;
+  margin: 20px 0;
+  padding-top: 30px;
+  text-align: center;
+}
+
+/* Label Styling */
+.search-label {
+  font-size: 1rem;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Form Styling */
+.search-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;      /* Ensures input & button stack on mobile */
+  justify-content: center;
+}
+
+/* Input Styling */
+.search-input {
+  padding: 10px;
+  width: 300px;
+  max-width: 80vw;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .search-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .search-input {
+    width: 90vw;
+    font-size: 0.9rem;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
